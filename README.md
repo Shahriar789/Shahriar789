@@ -18,7 +18,7 @@
 Name        : Imon Shahriar Ifti
 Role        : SQA Engineer & Project Coordinator
 Location    : Chittagong, Bangladesh
-Education   : B.Sc. CSE — International Islamic University Chittagong
+Education   : B.Sc. CSE — International Islamic University Chittagong (IIUC)
 
 
 Focus Areas:
@@ -118,12 +118,12 @@ Philosophy  : "Don't just report bugs — reproduce, analyze, document."
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shahriarifti&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=a0c4ff" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahriarifti&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=a0c4ff" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Shahriar789&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=a0c4ff" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahriar789&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=a0c4ff" height="165"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shahriarifti&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff" width="60%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shahriar789&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff" width="60%"/>
 </div>
 
 ---
@@ -137,7 +137,7 @@ Philosophy  : "Don't just report bugs — reproduce, analyze, document."
   <a href="https://linkedin.com/in/shahriarifti">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/shahriarifti">
+  <a href="https://github.com/Shahriar789">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://codeforces.com/profile/shahriarifti">
@@ -153,5 +153,5 @@ Philosophy  : "Don't just report bugs — reproduce, analyze, document."
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=shahriarifti&color=00d4ff&style=flat-square&label=Profile+Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Shahriar789&color=00d4ff&style=flat-square&label=Profile+Views"/>
 </div>
