@@ -134,13 +134,13 @@ Philosophy  : "Don't just report bugs — reproduce, analyze, document."
   <a href="mailto:shahriar.ifti.01@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/shahriarifti">
+  <a href="https://www.linkedin.com/in/imon-shahriar-ifti-b49211213/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Shahriar789">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://codeforces.com/profile/shahriarifti">
+  <a href="https://codeforces.com/profile/Shahriar_Ifti">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
 </div>
