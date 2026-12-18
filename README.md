@@ -1,157 +1,179 @@
-<!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Imon%20Shahriar%20Ifti&fontSize=45&fontColor=00d4ff&fontAlignY=38&desc=SQA%20Engineer%20%&descSize=18&descAlignY=58&descColor=a0c4ff" width="100%"/>
-</div>
-
-<!-- Typing animation -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Finding+bugs+before+users+do+%F0%9F%94%8D;Bridging+clients+%26+dev+teams+%F0%9F%8C%89;Quality+is+not+an+act%2C+it%27s+a+habit+%E2%9C%85;Test.+Track.+Deliver.+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
-
-<br/>
-
----
-
-## 🧑‍💻 About Me
-
-```yaml
-Name        : Imon Shahriar Ifti
-Role        : SQA Engineer & Project Coordinator
-Location    : Chittagong, Bangladesh
-Education   : B.Sc. CSE — International Islamic University Chittagong (IIUC)
-
-
-Focus Areas:
-  - Manual & Automation Testing
-  - Client Requirement Analysis
-  - Bug Tracking & Issue Management
-  - Mobile & Web Application QA
-  - Cross-team Coordination & Delivery
-
-Philosophy  : "Don't just report bugs — reproduce, analyze, document."
-```
-
----
-
-## 🛠️ Skills & Tools
-
-### 🖊️ Manual Testing
-<div>
-  <img src="https://img.shields.io/badge/Test%20Case%20Writing-2D6A4F?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UI%20Testing-40916C?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Integration%20Testing-52B788?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Regression%20Testing-74C69D?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Functional%20Testing-95D5B2?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Defect%20Reporting-1B4332?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Exploratory%20Testing-2D6A4F?style=for-the-badge&logoColor=white"/>
-</div>
-
-<br/>
-
-### 🤖 Automation Testing
-<div>
-  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TestNG-FF6D00?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BlazeMeter-CA2136?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Regression%20Automation-43B02A?style=for-the-badge&logoColor=white"/>
-</div>
-
-<br/>
-
-### 🔌 API & Performance Testing
-<div>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST%20API%20Testing-0096FF?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Load%20Testing-0077B6?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Browser%20DevTools-023E8A?style=for-the-badge&logoColor=white"/>
-</div>
-
-<br/>
-
-### 📱 Mobile Testing
-<div>
-  <img src="https://img.shields.io/badge/Android%20Testing-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
-  <img src="https://img.shields.io/badge/iOS%20Testing-000000?style=for-the-badge&logo=apple&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter%20Apps-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cross--Device%20Testing-3DDC84?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Usability%20Validation-218838?style=for-the-badge&logoColor=white"/>
-</div>
-
-<br/>
-
-### 🗄️ Database Testing
-<div>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Oracle%20PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Validation-4479A1?style=for-the-badge&logoColor=white"/>
-</div>
-
-<br/>
-
-### 🗂️ Project & Issue Tracking
-<div>
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jira-0A0FFF?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</div>
-
-<br/>
-
-### 💻 Languages & Frameworks
-<div>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shahriar789&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=a0c4ff" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahriar789&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=a0c4ff" height="165"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shahriar789&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d4ff&ring=00d4ff&fire=ff6b6b&currStreakLabel=00d4ff" width="60%"/>
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-  <a href="mailto:shahriar.ifti.01@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/imon-shahriar-ifti-b49211213/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Shahriar789">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://codeforces.com/profile/Shahriar_Ifti">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+  <a href="https://imon-shahriar-ifti.vercel.app/">
+    <img src="https://imon-shahriar-ifti.vercel.app/github/header.svg" width="100%" alt="Imon Shahriar Ifti — Business Analyst &amp; Project Coordinator"/>
   </a>
 </div>
 
+<p align="center">
+  <a href="https://imon-shahriar-ifti.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0563BB?style=flat-square&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/imon-shahriar-ifti-b49211213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:shahriar.ifti.01@gmail.com"><img src="https://img.shields.io/badge/Email-0b1b33?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://codeforces.com/profile/Shahriar_Ifti"><img src="https://img.shields.io/badge/Codeforces-0b1b33?style=flat-square&logo=codeforces&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Shahriar789&color=0563BB&style=flat-square&label=Profile+views"/>
+</p>
+
 <br/>
 
-<!-- Footer -->
+<table>
+<tr>
+<td width="52%" valign="top">
+
+### 👋 About me
+
+I'm a **Business Analyst & Project Coordinator** at **Coders Lab**, Chattogram. I sit between clients and code:
+
+- 🎯 Run discovery meetings and stakeholder interviews
+- 📝 Write **SRS / BRS**, module structure and user flows
+- 🧩 Build AI-assisted prototypes for client sign-off
+- 👥 Lead **3–4 developers** module by module (Agile)
+- ✅ Validate every module through **SQA & UAT**
+- ⚙️ Automate busy work with **n8n** and **Notion**
+
+**Domains:** ERP · School ERP (microservices) · Inventory · Transport · Restaurant POS · Marine survey · Websites
+
+</td>
+<td width="48%" valign="middle">
+  <img src="https://imon-shahriar-ifti.vercel.app/github/code-card.svg" width="100%" alt="analyst.ts code card"/>
+</td>
+</tr>
+</table>
+
+<img src="https://imon-shahriar-ifti.vercel.app/github/flow.svg" width="100%" alt="How a project flows with me: Discovery → SRS &amp; BRS → Prototype → Sprints &amp; demos → QA &amp; UAT → Go-live"/>
+
+## 🚀 Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏫 School ERP
+School administration (admissions, attendance, exams, fees) built as **microservices**: each module is its own service.
+
+`Microservices` `ERP` `Business Analysis`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏭 Garments ERP
+Order-to-billing: Booking → PI → PO → Sales Contract → BOE → Production → Challan → Billing.
+
+`React` `Java` `SRS/BRD` `UAT`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 📄 Paperco ERP
+Paper manufacturing operations mapped into ERP modules, incl. Bill of Materials research.
+
+`ERP` `BOM` `QA`
+
+</td>
+<td valign="top">
+
+#### 🍽️ Restaurant POS
+Order, billing and inventory workflows, with functional and regression testing.
+
+`POS` `Business Analysis` `QA`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+#### 🤖 AI Client Requirement Intake
+Client intake form → AI project brief (modules, open questions, risks) → Trello card.
+
+`n8n` `Groq LLM` `Trello API`
+
+</td>
+<td valign="top">
+
+#### 🌐 [Portfolio + Admin CMS](https://imon-shahriar-ifti.vercel.app/)
+My site: every section editable, timeline with photo posts, admin login.
+
+`Next.js` `Neon Postgres` `Vercel`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧪 Testing projects (public repos)</b></summary>
+<br/>
+
+| Repo | About |
+|---|---|
+| [Guru99_Automation](https://github.com/Shahriar789/Guru99_Automation) | Selenium WebDriver + Java automation for the Guru99 demo site |
+| [Testing-of-Echogpt](https://github.com/Shahriar789/Testing-of-Echogpt) | Test planning, manual execution, bug reports and Selenium-Java scripts |
+| [Automation_Testing](https://github.com/Shahriar789/Automation_Testing) | Automation testing task for Carelogix |
+| [Manual-Testing-](https://github.com/Shahriar789/Manual-Testing-) | Test cases, bug reports, checklists and test reports |
+| [Blood-Project-Testing](https://github.com/Shahriar789/Blood-Project-Testing) | Testing of the Blood Care app |
+| [Token_Management-System-DBMS](https://github.com/Shahriar789/Token_Management-System-DBMS) | Oracle Database course project |
+
+</details>
+
+📄 **Research:** *A YOLO-Assisted Framework for Potato Leaf Disease Detection and Classification using CNN and Multi-Head Attention* — ECCE 2025
+
+## 🛠️ Toolkit
+
+**Project stacks I've delivered on**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,java,js,ts,nodejs,react,nextjs,php,laravel,tailwind&perline=10" alt="Flutter, Java, JavaScript, TypeScript, Node.js, React, Next.js, PHP, Laravel, Tailwind"/>
+</p>
+
+**Data, testing & tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,selenium,postman,notion,git,github&perline=10" alt="MySQL, PostgreSQL, MongoDB, Selenium, Postman, Notion, Git, GitHub"/>
+</p>
+
+<table>
+<tr>
+<td valign="top" width="33%">
+
+**📋 Business analysis**<br/>
+Requirement analysis · Stakeholder interviews · SRS & BRS · Module design · User flows · UAT sign-off
+
+</td>
+<td valign="top" width="33%">
+
+**🧪 QA & testing**<br/>
+Test case design · Functional & regression · Selenium + TestNG · Postman · JMeter & BlazeMeter · Android & iOS
+
+</td>
+<td valign="top" width="34%">
+
+**⚙️ Delivery & AI**<br/>
+Agile · Jira · Trello · n8n · Notion · Claude · ChatGPT · Gemini · Prompt engineering
+
+</td>
+</tr>
+</table>
+
+## 🏅 Certifications & leadership
+
+- 🎓 **Automation Testing (Advanced)** — SQA Learning Academy, 2026
+- 🎓 **Software Quality Assurance Foundation** — EDGE Program, ICT Division, 2024
+- 🎓 **Microsoft Learn AI Skills Challenge** — 2023 · **Microsoft Learn Student Ambassador** (Alpha)
+- 🏆 Best Overall Project Design & Presentation · Best Campus Ambassador (National STEAM Olympiad) · Best Intern of the Month (Requin BD)
+- 🤝 Secretary, IEEE Computer Society Bangladesh Chapter GSMF · Vice-Chair, IEEE CS IIUC SB Chapter · AGS, IIUC Computer Club
+
+## 📊 GitHub stats
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Shahriar789&show_icons=true&hide_border=true&bg_color=0b1b33&title_color=4da3f5&icon_color=4da3f5&text_color=cfe3fa&count_private=true&border_radius=14" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahriar789&layout=compact&hide_border=true&bg_color=0b1b33&title_color=4da3f5&text_color=cfe3fa&border_radius=14" height="165"/>
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Shahriar789&color=00d4ff&style=flat-square&label=Profile+Views"/>
+  <img src="https://streak-stats.demolab.com/?user=Shahriar789&hide_border=true&background=0b1b33&stroke=4da3f5&ring=0563BB&fire=4da3f5&currStreakLabel=4da3f5&sideLabels=cfe3fa&dates=7f93ad&currStreakNum=ffffff&sideNums=ffffff&border_radius=14" width="70%"/>
 </div>
+
+<br/>
+
+<p align="center">
+  <a href="https://imon-shahriar-ifti.vercel.app/#contact"><b>Have a project in mind? Let's talk →</b></a>
+</p>
